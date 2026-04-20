@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c63ufkqvnxwux"]
+
+[ext_resource type="PackedScene" uid="uid://cxqljaw8p8m21" path="res://Code/Player/Player.tscn" id="1_uwm0f"]
+[ext_resource type="Texture2D" uid="uid://feissnddrqts" path="res://Sprites/Dungeon_Character.png" id="2_8pjrs"]
+
+[node name="Level1" type="Node2D" unique_id=1606849686]
+
+[node name="DungeonCharacter" type="Sprite2D" parent="." unique_id=1600810759]
+position = Vector2(220, 160)
+texture = ExtResource("2_8pjrs")
+
+[node name="Player" parent="." unique_id=1526475885 instance=ExtResource("1_uwm0f")]
+position = Vector2(383, 138)
